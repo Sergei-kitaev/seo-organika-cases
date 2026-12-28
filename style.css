@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+:root{--dark:#041e18;--mint:#86fba4;--green:#006646;--line:#c9dbd1}
+body{margin:0;background:#f4f8f5;color:var(--dark);font:18px/1.65 system-ui,-apple-system,sans-serif}
+header,.hero{background:var(--dark);color:white}
+nav,main,footer,.hero>div{width:min(1120px,90%);margin:auto}
+nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+nav,footer{padding:24px 0;border-bottom:1px solid #ffffff32;font-size:15px}
+a{color:inherit;text-underline-offset:.2em}
+nav a,.card,.row a{text-decoration:none}
+.brand{font-size:clamp(19px,4vw,27px);font-weight:800;letter-spacing:-.05em}
+i,.hero small,nav a:hover{color:var(--mint)}
+.hero>div{padding:60px 0 96px}
+small{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+h1,h2{line-height:1.13;letter-spacing:-.038em;text-wrap:balance}
+h1{font-size:clamp(33px,5.2vw,58px);margin:18px 0 38px}
+.hero h1{font-size:clamp(42px,6.6vw,80px);margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:-44px}
+.card{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;padding:14px;box-shadow:0 12px 30px #00271808}
+.card:hover{border-color:var(--green)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:contain;background:var(--dark);display:block;border-radius:12px}
+.card section{padding:22px 12px 12px}
+.card h2{font-size:clamp(23px,2.4vw,31px);margin:12px 0 22px}
+.row{color:var(--green);font-weight:650;font-size:16px}
+article{max-width:790px;margin:60px auto 0;font-size:clamp(17px,2vw,20px);overflow-wrap:anywhere}
+article h2{margin:1.7em 0 .6em;font-size:clamp(26px,3vw,36px)}
+article img{display:block;width:100%;border-radius:14px;margin:32px 0}
+article a{color:var(--green)}
+article .row,footer{margin-top:54px;padding-top:24px;border-top:1px solid var(--line)}
+footer{padding-bottom:36px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}article{margin-top:36px}.hero>div{padding:36px 0 78px}.card{padding:9px}nav{padding:18px 0}}
